@@ -1,0 +1,10 @@
+Palete de cores oficial
+- Cores predominantes: branco (#ffffff) e vermelho (#e61515)
+- Cores secundárias: cinza claro (#e5e3d6) e cinza escuro (#676966)
+
+Tipografia: montserrat 
+
+Regras da comunicação: sempre utilizar terceira pessoa, nunca utilizar primeira pessoa.
+
+Link do site: https://palterm.com.br/
+Link do Instagram: https://www.instagram.com/palterm/

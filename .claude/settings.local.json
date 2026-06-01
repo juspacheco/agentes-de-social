@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"C:\\\\Users\\\\julia\\\\Social Media SO\\\\\")",
+      "Bash(ls \"C:\\\\Users\\\\julia\\\\.claude\\\\\" 2>/dev/null || echo \"Pasta .claude não encontrada\")",
+      "PowerShell(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\julia\\\\Social Media SO\\\\skills\\\\instrucoes-workspace\" -Force)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\julia\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\dcf69d96-81b4-4835-8b8f-a3c6381e1c30\\\\bebeddcb-1fb5-480c-8a49-98e43b99a1e1\\\\skills\\\\atualizacao-de-tarefas\\\\\" -Recurse | ForEach-Object { $_.FullName })",
+      "Bash(python gerar_dna_pdf.py)",
+      "Bash(pip install *)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\julia\\\\Social Media SO\\\\projetos\\\\Aguda\" | Select-Object Name, @{N=\"Tamanho\";E={\"{0:N0} KB\" -f \\($_.Length/1KB\\)}})",
+      "Bash(ls \"C:\\\\Users\\\\julia\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\dcf69d96-81b4-4835-8b8f-a3c6381e1c30\\\\bebeddcb-1fb5-480c-8a49-98e43b99a1e1\\\\skills\\\\\")",
+      "PowerShell(ls \"C:\\\\Users\\\\julia\\\\Social Media SO\\\\\")",
+      "PowerShell($env:PYTHONIOENCODING = \"utf-8\"; cd \"C:\\\\Users\\\\julia\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\dcf69d96-81b4-4835-8b8f-a3c6381e1c30\\\\bebeddcb-1fb5-480c-8a49-98e43b99a1e1\\\\skills\\\\skill-creator\" && python -m scripts.package_skill \"C:\\\\Users\\\\julia\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\dcf69d96-81b4-4835-8b8f-a3c6381e1c30\\\\bebeddcb-1fb5-480c-8a49-98e43b99a1e1\\\\skills\\\\roteiros-reels\" 2>&1 | Out-String)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\julia\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\\" -Recurse -Filter \"SKILL.md\" | Where-Object { $_.FullName -match \"roteiros-reels|stories-instagram\" } | Select-Object FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\julia\\\\Social Media SO\" -Force)",
+      "Bash(Select-Object Name, FullName, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(python -c \"from reportlab.pdfgen import canvas; print\\('reportlab ok'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(Out-String)",
+      "WebSearch"
+    ]
+  }
+}
