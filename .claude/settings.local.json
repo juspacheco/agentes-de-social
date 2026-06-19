@@ -18,7 +18,29 @@
       "Bash(python -c \"from reportlab.pdfgen import canvas; print\\('reportlab ok'\\)\")",
       "Bash(python -c ' *)",
       "Bash(Out-String)",
-      "WebSearch"
+      "WebSearch",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__get_page_text",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git config *)",
+      "Bash(git push *)",
+      "Bash(gh pr create --title 'docs: Padrões de stories B2B para Palterm' --body ' *)",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__list-brand-kits",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__request-outline-review",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__get-design",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__generate-design-structured",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__generate-design",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__get-design-pages",
+      "mcp__visualize__read_me",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__copy-design",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__start-editing-transaction",
+      "mcp__visualize__show_widget",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__cancel-editing-transaction",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__get-design-content",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__perform-editing-operations",
+      "mcp__d8063d06-fe6d-46bd-ad13-247651e52d74__get-design-thumbnail"
     ]
   }
 }
